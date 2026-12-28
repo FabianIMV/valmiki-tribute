@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Valmiki · un tributo</title>
+<meta name="description" content="Una página para darle las gracias a Valmiki, el primer poeta: el hormiguero, la grulla, el primer verso y los siete libros del Ramayana.">
+<meta name="theme-color" content="#8dbcb8">
+<meta property="og:title" content="Valmiki · un tributo">
+<meta property="og:description" content="Una página para darle las gracias al primer poeta.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://fabianimv.github.io/valmiki-tribute/">
+<meta property="og:image" content="https://fabianimv.github.io/valmiki-tribute/img/portada.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="img/icono.svg">
+<link rel="preload" href="fuentes/gotu-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<a class="saltar" href="#hormiguero">Saltar al contenido</a>
+
+<main>
+  <header class="escena llegada" id="llegada">
+    <picture class="pintura">
+      <source media="(max-aspect-ratio: 9/10)" srcset="img/amanecer-v.webp" width="1000" height="1900">
+      <img src="img/amanecer.webp" width="2200" height="1300" fetchpriority="high" alt="Acuarela: al amanecer, un anciano de barba blanca escribe sobre una hoja de palma a la orilla de un río. Dos grullas de cuello rojo están en el agua.">
+    </picture>
+    <div class="niebla" aria-hidden="true"></div>
+    <canvas class="cielo" id="cieloLlegada" aria-hidden="true"></canvas>
+    <div class="texto">
+      <p class="deva" lang="sa">वाल्मीकि</p>
+      <h1>Valmiki</h1>
+      <p class="entrada">La tradición lo llama <i>ādikavi</i>, el primer poeta. Esta página es para darle las gracias.</p>
+      <button type="button" class="boton" id="entrar">Escuchar el río</button>
+    </div>
+  </header>
+
+  <section class="escena hormiguero" id="hormiguero" aria-labelledby="t-hormiguero">
+    <div class="texto">
+      <h2 id="t-hormiguero">El hombre del hormiguero</h2>
+      <p>Cuenta la leyenda que era un asaltante de caminos y se llamaba Ratnakara. Un día unos sabios le preguntaron si su familia, que vivía de lo robado, cargaría también con la culpa. Fue a preguntar en casa. Nadie quiso.</p>
+      <p>Los sabios le dieron el nombre de Rama para que lo repitiera, pero no era capaz de decirlo. Entonces le dieron otra palabra: <i>marā</i>, «muerto». Que la dijera sin parar.</p>
+    </div>
+    <div class="bosque" id="bosque">
+      <div class="pintura">
+        <img src="img/hormiguero.webp" width="1800" height="1350" loading="lazy" alt="Acuarela: un hombre de barba negra medita sentado en un claro del bosque.">
+        <img src="img/hormiguero-despues.webp" width="1800" height="1350" loading="lazy" id="despues" alt="">
+        <canvas id="hormigas" aria-hidden="true"></canvas>
+      </div>
+      <div class="rezo">
+        <p class="silabas-rezo" id="rezo" lang="sa" aria-hidden="true"></p>
+        <p class="sentido" id="rezoSentido" aria-live="polite">marā, «muerto»</p>
+        <button type="button" class="boton" id="repetir" aria-pressed="false">Repetir la palabra</button>
+      </div>
+    </div>
+    <div class="texto cierre">
+      <p>Dicen que pasaron años y que las hormigas levantaron su casa sobre él. En sánscrito, hormiguero es <i>valmīka</i>. Quien salió de ahí se llamó <i>Vālmīki</i>.</p>
+      <p class="nota">La leyenda es posterior: no está en su Ramayana. Muchos de sus devotos, que lo veneran como a un dios, no la aceptan.</p>
+    </div>
+  </section>
+
+  <section class="escena lamento" id="verso" aria-labelledby="t-verso">
+    <div class="pintura"><img src="img/lamento.webp" width="2000" height="1400" loading="lazy" alt="Acuarela gris: una grulla sola baja la cabeza hacia el agua. Una flecha con pluma roja flota a su lado."></div>
+    <div class="texto">
+      <h2 id="t-verso">El dolor que salió en verso</h2>
+      <p>Una mañana bajó a bañarse al río Tamasa. «Mira esta agua», le dijo a su discípulo, «es clara como la mente de una buena persona».</p>
+      <p>En la orilla jugaba una pareja de grullas. Una flecha mató al macho y la hembra gritó. A Valmiki se le escapó una maldición contra el cazador, y al oírse notó algo raro: tenía medida. Cuatro partes de ocho sílabas, lista para cantarse.</p>
+      <p>De su pena, <i>śoka</i>, había nacido el verso, <i>śloka</i>.</p>
+    </div>
+    <div class="poema">
+      <div class="agua" id="agua" lang="sa" role="group" aria-label="Las treinta y dos sílabas del primer verso"></div>
+      <p class="traduccion">«Cazador, no tendrás descanso por años sin fin, porque de esta pareja de grullas mataste a uno, perdido de amor».</p>
+      <button type="button" class="boton" id="cantar">Escuchar el verso</button>
+      <p class="nota">Los círculos anchos son sílabas largas; los pequeños, breves. Toca uno para oírlo.</p>
+    </div>
+  </section>
+
+  <section class="libros" id="libros" aria-labelledby="t-libros">
+    <div class="texto">
+      <h2 id="t-libros">Siete libros en ese mismo metro</h2>
+      <p>Brahma fue a verlo y le pidió que contara así la historia completa de Rama. Le prometió que duraría «mientras haya montañas y ríos sobre la tierra». Fueron unos veinticuatro mil versos.</p>
+    </div>
+    <ol class="hojas">
+      <li><img src="img/libro-1.webp" width="900" height="420" loading="lazy" alt=""><div><h3>La infancia</h3><p class="kanda">Bālakāṇḍa</p><p>Nadie podía mover el arco de Shiva. Rama lo levanta, lo tensa y lo parte. Así se casa con Sita.</p></div></li>
+      <li><img src="img/libro-2.webp" width="900" height="420" loading="lazy" alt=""><div><h3>Ayodhya</h3><p class="kanda">Ayodhyākāṇḍa</p><p>Cuando iban a coronarlo, lo destierran catorce años. Su hermano Bharata no acepta el trono y pone en él las sandalias de Rama.</p></div></li>
+      <li><img src="img/libro-3.webp" width="900" height="420" loading="lazy" alt=""><div><h3>El bosque</h3><p class="kanda">Araṇyakāṇḍa</p><p>Un ciervo de oro pasa junto a la choza y Rama lo sigue. Era un engaño: Ravana se lleva a Sita.</p></div></li>
+      <li><img src="img/libro-4.webp" width="900" height="420" loading="lazy" alt=""><div><h3>Kishkindha</h3><p class="kanda">Kiṣkindhākāṇḍa</p><p>En el reino de los monos encuentra aliados. Hanuman se presenta, y Rama admira lo bien que habla.</p></div></li>
+      <li><img src="img/libro-5.webp" width="900" height="420" loading="lazy" alt=""><div><h3>El libro hermoso</h3><p class="kanda">Sundarakāṇḍa</p><p>Hanuman cruza el mar de un salto, encuentra a Sita en Lanka y le entrega el anillo de Rama.</p></div></li>
+      <li><img src="img/libro-6.webp" width="900" height="420" loading="lazy" alt=""><div><h3>La guerra</h3><p class="kanda">Yuddhakāṇḍa</p><p>Los monos tienden un puente sobre el mar. Ravana cae y el destierro se termina.</p></div></li>
+      <li><img src="img/libro-7.webp" width="900" height="420" loading="lazy" alt=""><div><h3>El último libro</h3><p class="kanda">Uttarakāṇḍa</p><p>Años después, dos hermanos cantan el poema ante Rama. Él todavía no sabe que son sus hijos.</p></div></li>
+    </ol>
+  </section>
+
+  <section class="escena noche" id="noche" aria-labelledby="t-noche">
+    <div class="pintura"><img src="img/noche.webp" width="2000" height="1250" loading="lazy" alt="Acuarela nocturna: Valmiki enseña a dos niños junto a una lámpara; uno toca la vina. Sita los mira desde la puerta iluminada de una choza."></div>
+    <div class="luciernagas" id="luciernagas" aria-hidden="true"></div>
+    <div class="texto">
+      <h2 id="t-noche">El poeta entra en su poema</h2>
+      <p>Cuando Rama envió lejos a Sita, embarazada, Valmiki le abrió la puerta de su ashram. Ahí nacieron Lava y Kusha.</p>
+      <p>A ellos les enseñó el poema de memoria. Antes que un libro, el Ramayana fue la voz de dos niños.</p>
+    </div>
+  </section>
+
+  <section class="escena dictado" id="vyasa" aria-labelledby="t-vyasa">
+    <div class="pintura"><img src="img/dictado.webp" width="2000" height="1250" loading="lazy" alt="Acuarela al atardecer: el sabio Vyasa dicta sentado en una isla y Ganesha escribe con su colmillo sobre una hoja de palma."></div>
+    <div class="texto">
+      <h2 id="t-vyasa">El que le dictó a Ganesha</h2>
+      <p>Fue Vyasa, el otro gran poeta. Nació en una isla del Yamuna y llevaba en la cabeza el Mahabharata, unos cien mil versos.</p>
+      <p>Ganesha aceptó escribirlo si él no dejaba de dictar. Vyasa le pidió que no escribiera nada sin entenderlo. Este tributo también es suyo.</p>
+      <p><a href="https://fabianimv.github.io/ganesha-tribute/">Visitar el tributo a Ganesha</a></p>
+    </div>
+  </section>
+
+  <section class="escena gracias" id="gracias" aria-labelledby="t-gracias">
+    <div class="pintura"><img src="img/gracias.webp" width="2000" height="1300" loading="lazy" alt="Acuarela: el mismo río en la mañana. En la orilla queda un manuscrito de hojas de palma, atado."></div>
+    <canvas class="cielo" id="cieloGracias" aria-hidden="true"></canvas>
+    <div class="texto">
+      <h2 id="t-gracias">Gracias, Valmiki</h2>
+      <p>Por escuchar a una grulla.</p>
+      <p>Por hacer del dolor algo que se puede cantar.</p>
+      <p>Por abrirle la puerta a Sita.</p>
+      <p>Por ponerles voz a los dioses, para que pudiéramos conocerlos.</p>
+      <p>Y gracias a Vyasa, que dictó, y a Ganesha, que escribió.</p>
+      <form id="carta">
+        <label for="mensaje">Escribe tu agradecimiento. Cada letra será una grulla.</label>
+        <textarea id="mensaje" rows="2" maxlength="160">Gracias por escribir para los dioses</textarea>
+        <button type="submit" class="boton">Dejarlo volar</button>
+        <p class="nota" id="cartaEstado" aria-live="polite">No se guarda ni se envía a ninguna parte.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>Su día, Valmiki Jayanti, es la luna llena de Ashvin, entre septiembre y octubre.</p>
+  <p>El verso, el río y las palabras de Brahma vienen del Ramayana, <i>Bālakāṇḍa</i> 2. La historia del hormiguero, de textos posteriores como el <i>Adhyātma Rāmāyaṇa</i>.</p>
+  <p>Acuarelas y música hechas con código.</p>
+</footer>
+
+<button type="button" class="musica" id="musica" aria-pressed="false">Música</button>
+
+<script src="js/musica.js"></script>
+<script src="js/grullas.js"></script>
+<script src="js/hormigas.js"></script>
+<script src="js/principal.js"></script>
+</body>
+</html>
