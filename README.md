@@ -2,13 +2,12 @@
 
 > वाल्मीकि — *ādikavi*, el primer poeta
 
-Una página para darle las gracias a **Valmiki**, autor del Ramayana, y a **Vyasa**, que le dictó
-el Mahabharata a Ganesha.
+Una página para darle las gracias a **Valmiki**, autor del Ramayana.
 
 **Sitio:** https://fabianimv.github.io/valmiki-tribute/
 
-Hermana de [Ganesha · un tributo](https://fabianimv.github.io/ganesha-tribute/). Aquella es una
-estampa de color plano y contorno grueso; esta es una acuarela lavada, sin contornos.
+Otros tributos: [Ganesha](https://fabianimv.github.io/ganesha-tribute/), una estampa de color plano y
+contorno grueso, y [Vyasa](https://fabianimv.github.io/vyasa-tribute/), otra acuarela lavada como esta.
 
 ## El recorrido
 
@@ -17,7 +16,7 @@ estampa de color plano y contorno grueso; esta es una acuarela lavada, sin conto
 3. **El dolor que salió en verso.** Las 32 sílabas del primer śloka, largas y breves. Se puede escuchar entero o tocar sílaba por sílaba.
 4. **Siete libros.** El Ramayana en siete hojas de palma atadas.
 5. **El poeta entra en su poema.** Sita, Lava y Kusha en el ashram.
-6. **El que le dictó a Ganesha.** Vyasa y el Mahabharata.
+6. **Otros tributos.** Enlaces a los de Vyasa y Ganesha.
 7. **Gracias.** Cada letra de tu mensaje se vuelve una grulla. No se guarda ni se envía.
 
 ## Cómo está hecho
