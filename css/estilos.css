@@ -115,6 +115,7 @@ h1{font-size:clamp(3.6rem,min(9.6vw,17svh),10rem);line-height:1;letter-spacing:-
 .dictado .texto{margin-inline:auto;max-width:44rem}
 .dictado>.pintura{height:min(100%,max(100svh,62.5vw))}
 .dictado a{color:inherit;text-underline-offset:.22em}
+.enlaces{display:flex;flex-wrap:wrap;gap:.4rem 1.8rem}
 
 /* gracias */
 .gracias{--fondo:#93b8a9;--tinta:#0f3134;min-height:138svh}
